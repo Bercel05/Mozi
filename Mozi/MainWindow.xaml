@@ -1,0 +1,40 @@
+﻿<Window x:Class="Mozi.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Mozi" Height="600" Width="1000">
+
+    <Grid Margin="10">
+
+        <DataGrid x:Name="dgFilmek"
+                  Margin="10,10,220,10"
+                  AutoGenerateColumns="True"
+                  IsReadOnly="True"
+                  SelectionMode="Single"
+                  SelectionUnit="FullRow"/>
+
+        <StackPanel HorizontalAlignment="Right"
+                    Width="180"
+                    Margin="0,50,20,0"
+                    VerticalAlignment="Top">
+
+            <Button x:Name="btnJegyek"
+                    Content="Jegyek száma"
+                    Height="50"
+                    Margin="0,0,0,20"
+                    Click="btnJegyek_Click"/>
+
+            <Button x:Name="btnLegdragabb"
+                    Content="Legdrágább"
+                    Height="50"
+                    Margin="0,0,0,20"
+                    Click="btnLegdragabb_Click"/>
+
+            <Button x:Name="btnKilepes"
+                    Content="Kilépés"
+                    Height="50"
+                    Click="btnKilepes_Click"/>
+
+        </StackPanel>
+
+    </Grid>
+</Window>
